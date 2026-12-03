@@ -1,6 +1,26 @@
 body {
-  
+   background-color: #f4f1e8;
+    font-family: Arial, times-new-roman;
+    color: #333333;
+    line-height: 2;
 }
+h1 {
+  background-color:#525252;
+  border-bottom: 2px solid #000000;
+  margin-top: 20px
+}
+a { 
+  color: #62FA4D;
+  font-weight: bold;
+}
+img { 
+  border-radius: 10px;
+  margin: 10px
+  width: 250px
+  height: 150px
+}
+
+  
 
 .my-work {
   
