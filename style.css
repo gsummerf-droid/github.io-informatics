@@ -1,7 +1,7 @@
 body {
    background-color: #f4f1e8;
     font-family: Arial, times-new-roman;
-    color: #333333;
+    color: #D9D9D9;
     line-height: 2;
 }
 h1 {
@@ -30,5 +30,7 @@ img {
 }
 
 .work-card {
-  
+   padding: 20px;
+  background: #4A4A4A;
+  border-radius: 12px;
 }
